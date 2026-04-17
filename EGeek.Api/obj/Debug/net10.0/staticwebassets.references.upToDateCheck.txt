@@ -1,0 +1,2 @@
+C:\Users\asena\source\repos\EGeek\EGeek.FakeApi\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\asena\source\repos\EGeek\EGeek.FakeApi\obj\Debug\net10.0\staticwebassets.build.json

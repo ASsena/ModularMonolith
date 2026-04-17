@@ -1,0 +1,15 @@
+C:\Users\asena\source\repos\EGeek\EGeek.Order\bin\Debug\net10.0\EGeek.Order.deps.json
+C:\Users\asena\source\repos\EGeek\EGeek.Order\bin\Debug\net10.0\EGeek.Order.dll
+C:\Users\asena\source\repos\EGeek\EGeek.Order\bin\Debug\net10.0\EGeek.Order.pdb
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.csproj.AssemblyReference.cache
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.AssemblyInfoInputs.cache
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.AssemblyInfo.cs
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.csproj.CoreCompileInputs.cache
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.dll
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\refint\EGeek.Order.dll
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Order.pdb
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\ref\EGeek.Order.dll
+C:\Users\asena\source\repos\EGeek\EGeek.Order\bin\Debug\net10.0\EGeek.Order.Contract.dll
+C:\Users\asena\source\repos\EGeek\EGeek.Order\bin\Debug\net10.0\EGeek.Order.Contract.pdb
+C:\Users\asena\source\repos\EGeek\EGeek.Order\obj\Debug\net10.0\EGeek.Or.7614684C.Up2Date

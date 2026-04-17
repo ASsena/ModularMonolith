@@ -1,0 +1,153 @@
+@url = http://localhost:5124
+@fake_url = http://localhost:5027
+
+
+POST {{url}}/v1/users/
+Accept: application/json
+Content-Type: application/json
+{
+  "email": "alter@egeek.com",
+  "password": "@teDsst01",
+  "role": "catalog"
+}
+
+###
+POST {{url}}/v1/token
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "alter@egeek.com",
+  "password": "@teDsst01"
+}
+
+###
+
+POST {{url}}/v1/catalog/products/
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3NzU4MTcsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.sZbllhMAuZpTEL17vxiPabcM2G3ZIXHWrLpWxfl0px0
+
+{
+  "name": "sample product",
+  "description": "This is a sample product.",
+  "price": 10.99,
+  "quantityInStock": 100,
+  "weightInGrams": 500,
+  "heightInCentimeters": 10,
+  "widthInCentimeters": 5
+}
+
+###
+
+GET {{url}}/v1/catalog/products/9ed4ab4a-ac5f-4a73-b2c6-b1dd866d97f9
+Accept: application/json
+Content-Type: application/json
+
+###
+
+GET {{url}}/v1/catalog/products
+Accept: application/json
+Content-Type: application/json
+
+###
+
+PATCH {{url}}/v1/catalog/products/af382cc7-fa84-432a-b153-15a6216e5015
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzYxNzMyMjgsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.YA3ycEmC9kmpUcbXCf9td0RsNKTy1m7663BvIgV_cwQ
+
+{
+  "quantityInStock": 3
+}
+
+###
+
+
+PATCH {{url}}/v1/catalog/products/7c34b141-4bed-4d60-b991-6342203c240f/price
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzYxNzMyMjgsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.YA3ycEmC9kmpUcbXCf9td0RsNKTy1m7663BvIgV_cwQ
+{
+  "price": 40.10
+}
+
+###
+
+
+POST {{fake_url}}/process-payment
+Accept: application/json
+Content-Type: application/json
+{
+  "amount": 40.10,
+  "cardNumber": "4111111111111111",
+  "cardHolderName": "John Doe",
+  "expirationDate": "2026-12-31",
+  "cvv": "123"
+}
+
+###
+
+POST {{fake_url}}/calculate-shipping
+Accept: application/json
+Content-Type: application/json
+{
+  "zipCode": "12",
+  "Products": [
+    {
+      "weightInGrams": 500,
+      "heightInCentimeters": 10,
+      "widthInCentimeters": 5,
+      "lengthInCentimeters": 20
+    }
+  ]
+}
+
+###
+
+POST {{url}}/v1/purchase/shopping-cart/add-product
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3MDYxNDcsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.5slnEwEjbpd3KrjhxpO7z478RHODf0UG1L2dO0zYwIQ
+{
+  "ProductId": "9ed4ab4a-ac5f-4a73-b2c6-b1dd866d97f9",
+  "Quantity": 2
+}
+
+###
+
+GET {{url}}/v1/purchase/shopping-cart
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3MDYxNDcsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.5slnEwEjbpd3KrjhxpO7z478RHODf0UG1L2dO0zYwIQ
+
+###
+
+GET {{url}}/v1/purchase/shipping/cost/08140130
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3MTgxNDUsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.6VIFpALVCDtBCa58GtG4MXfPcaOkJFKhBXb5RqTO49w
+###
+
+POST {{url}}/v1/purchase/checkout
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3MTgxNDUsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.6VIFpALVCDtBCa58GtG4MXfPcaOkJFKhBXb5RqTO49w
+
+{
+  "ZipCode": "08140130",
+  "CardNumber": "1234567891234567",
+  "CardholderName": "John Doe",
+  "ExpirationDate": "2026-12-31",
+  "Cvv": "123"
+}
+
+###
+
+GET  {{url}}/v1/orders
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJhbHRlckBlZ2Vlay5jb20iLCJleHAiOjE3NzY3MTgxNDUsImlzcyI6IkVHZWVrIiwiYXVkIjoiRUdlZWsifQ.6VIFpALVCDtBCa58GtG4MXfPcaOkJFKhBXb5RqTO49w
+
+
+###

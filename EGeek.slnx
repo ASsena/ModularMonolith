@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="EGeek.Api/EGeek.Api.csproj" Id="a1b2c3d4-e5f6-7890-abcd-ef1234567890" />
+  <Project Path="EGeek.Catalog.Contract/EGeek.Catalog.Contract.csproj" Id="78f4ffa6-88d8-40c5-b323-a1349149ce1d" />
+  <Project Path="EGeek.Catalog/EGeek.Catalog.csproj" Id="e2cb78d0-91fe-42f6-8baf-bd4c28f9ecf4" />
+  <Project Path="EGeek.FakeApi/EGeek.FakeApi.csproj" Id="c517b801-d072-4add-8003-5f72ec6f869e" />
+  <Project Path="EGeek.Id.Contract/EGeek.Id.Contract.csproj" Id="0e35b03b-9981-4beb-8f89-31c28cdf60e9" />
+  <Project Path="EGeek.Id/EGeek.Id.csproj" Id="f9e8d7c6-b5a4-3210-fedc-ba9876543210" />
+  <Project Path="EGeek.Order.Contract/EGeek.Order.Contract.csproj" Id="acd2d663-0d15-453e-9c00-e6307919337f" />
+  <Project Path="EGeek.Order/EGeek.Order.csproj" Id="9cc44598-2531-46fb-bc38-bb2ab5815cc5" />
+  <Project Path="EGeek.Purchase/EGeek.Purchase.csproj" Id="15c777ca-67df-4a7f-aa65-a8c56f76302f" />
+  <Properties Name="NDepend">
+    <Property Name="Project" Value="&quot;.\EGeek.ndproj&quot;" />
+  </Properties>
+</Solution>
